@@ -423,6 +423,8 @@ Thanks to [Michal Grzegorczyk](https://www.linkedin.com/in/michalgrzegorczyk-dev
     - `ngAfterContentChecked`: Called after the projected content has been checked
     - `ngAfterViewInit`: Called after the component's view and its child views are initialized
     - `ngAfterViewChecked`: Called after the component's view and its child views have been checked
+    - `afterNextRender`: Runs once the next time that all components have been rendered to the DOM
+    - `afterEveryRender`: 	Runs every time all components have been rendered to the DOM
     - `ngOnDestroy`: Called just before the component is destroyed
 
     You implement a hook by declaring a method with the corresponding name on your component class and optionally implementing the associated interface (e.g., `OnInit`).
